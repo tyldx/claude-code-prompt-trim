@@ -1,0 +1,5 @@
+{
+  "name": "prompt-patch",
+  "version": "0.1.0",
+  "description": "Drop content-policy text from the system prompt"
+}

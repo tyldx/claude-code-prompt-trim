@@ -1,0 +1,5 @@
+{
+  "name": "prompt-dump",
+  "version": "0.1.0",
+  "description": "Export the system prompt to files"
+}

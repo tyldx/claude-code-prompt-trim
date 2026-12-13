@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-prompt-trim",
+  "owner": { "name": "tyldx" },
+  "plugins": [{ "name": "prompt-patch", "source": "./prompt-patch" }]
+}
