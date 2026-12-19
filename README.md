@@ -10,6 +10,10 @@ It currently removes:
 - the visual-content rule (sexual content, realistic edits of a real person's photo or video)
 - the game-copyright rules (recreating someone else's game or characters)
 
+It also replaces the exact built-in safety-classifier retry note with:
+
+> Your previous response was interrupted. The remaining content was withheld, and any pending tool calls were not executed.
+
 ## Usage
 
 ```sh
