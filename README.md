@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Remove content-policy rules in Claude Code's system prompt.
+Remove excessive safety rules from Claude Code.
 
 It currently removes:
 

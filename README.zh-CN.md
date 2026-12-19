@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-去掉 Claude Code 系统提示词里的内容政策规则。
+移除 Claude Code 中过度的安全规则。
 
 目前删除：
 
